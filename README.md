@@ -3,10 +3,12 @@
 Built apps from the Sphero Mini patch work. **Keep this repo private**: the
 builds contain Sphero's apps and games.
 
-The files are under **Releases**, one release per app. Each release lists every
-build, oldest first; the newest is the last one listed.
+One folder per app. In a folder, the build with the highest number (or "phase")
+is the newest. To download a build on GitHub: open it, then tap **Download** (or
+**View raw**). The Exile iOS IPAs and the Exile XAPK are over 100 MB, so they are
+stored with Git LFS; they download the same way.
 
-| Release | What |
+| Folder | What |
 |---|---|
 | exile-ios | Exile 1.1.2 iOS port (unsigned IPAs; sign before installing) |
 | exile-android | Exile 1.1.2 Android with Mini support (APKs, XAPK) |

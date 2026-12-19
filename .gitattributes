@@ -1,0 +1,2 @@
+exile-ios/*.ipa filter=lfs diff=lfs merge=lfs -text
+exile-android/*.xapk filter=lfs diff=lfs merge=lfs -text
